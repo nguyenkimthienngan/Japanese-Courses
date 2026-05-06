@@ -1,3 +1,4 @@
+
 # =========================
 # Node modules
 # =========================
@@ -61,3 +62,5 @@ coverage/
 # =========================
 *.tmp
 *.temp
+/src/generated/prisma
+server/.env
